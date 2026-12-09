@@ -99,7 +99,7 @@ php bin/console sulu:search:reindex
 
 1. Navigate to **Glossary** in the Sulu admin navigation
 2. Click on **Add**
-3. Choose the type, enter title and explanation
+3. Choose the type, enter **Term** and **Long form**
 4. Add description, image and link (optional)
 5. Publish your entry
 

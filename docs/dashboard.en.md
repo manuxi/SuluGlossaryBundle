@@ -17,7 +17,3 @@ The bars carry the language code (`DE`, `EN`). The original language is the defa
 The tile sits in the narrow column. It needs the **View** permission for `sulu.glossary.entries` and only reads data, through the repository of the bundle.
 
 The latest changes are shown by the **Recent activity** tile of the dashboard; the bundle logs its events there (see [Publishing](publishing.en.md)). The translations tile of the dashboard counts pages and articles, not glossary entries, so this tile provides the language overview.
-
-## Screenshots needed
-
-- Dashboard with the **Glossary** tile for two languages, one of them incomplete, with the **What is missing?** list

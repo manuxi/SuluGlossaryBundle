@@ -11,6 +11,10 @@
     ],
     "homepage": "https://github.com/manuxi/SuluGlossaryBundle",
     "license": "MIT",
+    "support": {
+        "issues": "https://github.com/manuxi/SuluGlossaryBundle/issues",
+        "source": "https://github.com/manuxi/SuluGlossaryBundle"
+    },
     "authors": [
         {
             "name": "Manuxi"

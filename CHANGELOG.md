@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- Types: the three values are fixed, a template of its own can only relabel or leave values out.
+- Twig: third argument `types` of `sulu_get_glossary_entries()`, arguments and defaults of the filter `abbr`, safe HTML, Twig error without `auto_abbr`; the default view shows no link.
+- Smart content: filter by type and the sortings.
+- Settings: the default view does not use the switches, unsaved settings are `null`.
+- README: field names "Term" and "Long form" as in the form.
+- `composer.json`: support links.
+
 ## 1.1.0 - 2026-11-14
 
 ### Added
