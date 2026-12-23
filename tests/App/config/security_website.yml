@@ -1,0 +1,12 @@
+# Sulu 3.0 registers and configures the SecurityBundle of the test kernel only in the admin context. The automation
+# bundle needs "security.token_storage" in the website context too, so this mirrors the unsecured website firewall
+# of newer Sulu versions.
+security:
+    providers:
+        anonymous:
+            memory: ~
+
+    firewalls:
+        website:
+            pattern: ^/
+            security: false
