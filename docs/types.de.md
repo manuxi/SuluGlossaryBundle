@@ -10,4 +10,4 @@ Jeder Glossar-Eintrag hat einen Typ:
 
 Der Typ ist ein nicht übersetzbares Feld des Templates (`multilingual="false"`), wird im Formular als Auswahl angezeigt und steht als `type` im normalisierten Inhalt, in der Liste und im Smart Content zur Verfügung. Die Beschriftungen sind die Übersetzungen `sulu_glossary.type.{abbreviation,acronym,term}`.
 
-Um Werte hinzuzufügen oder zu ändern, das Template `default` nach `config/templates/glossary_entries/` kopieren und die Werte der Auswahl anpassen.
+Die drei Werte sind fest: die Entität speichert nur `abbreviation`, `acronym` und `term`, jeder andere Wert wird zu `term`. Ein eigenes Template (`config/templates/glossary_entries/`) kann die Auswahl anders beschriften oder Werte weglassen, aber keine neuen Typen hinzufügen.

@@ -15,7 +15,7 @@ Mit dem Smart-Content-Provider `glossary_entries` werden Listen von Glossar-Eint
 </property>
 ```
 
-Filter: Excerpt-Tags und -Kategorien, Limit, Paginierung, Darstellung und Sortierung. Es wird nur der Live-Inhalt der aktuellen Sprache geliefert.
+Filter: Excerpt-Tags und -Kategorien, Typ (Abkürzung, Akronym, Begriff), Limit, Paginierung und Darstellung. Sortieren lässt sich nach Titel, Veröffentlichungs-, Autoren-, Erstell- und Änderungsdatum. Es wird nur der Live-Inhalt der aktuellen Sprache geliefert.
 
 ```twig
 {% for entry in entries %}

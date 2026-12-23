@@ -10,4 +10,4 @@ Every glossary entry has a type:
 
 The type is an unlocalized field of the template (`multilingual="false"`), shown as a select in the form and available as `type` in the normalized content, in the list and in smart content. The labels are the translations `sulu_glossary.type.{abbreviation,acronym,term}`.
 
-To add or change values, copy the template `default` to `config/templates/glossary_entries/` and adjust the select values.
+The three values are fixed: the entity stores only `abbreviation`, `acronym` and `term`, any other value becomes `term`. A template of your own (`config/templates/glossary_entries/`) can label the select differently or leave values out, but cannot add new types.

@@ -99,7 +99,7 @@ php bin/console sulu:search:reindex
 
 1. Navigiere zu **Glossar** in der Sulu-Admin-Navigation
 2. Klicke auf **Hinzufügen**
-3. Wähle den Typ, gib Titel und Erklärung ein
+3. Wähle den Typ, gib **Begriff** und **Langform** ein
 4. Ergänze Beschreibung, Bild und Link (optional)
 5. Veröffentliche deinen Eintrag
 

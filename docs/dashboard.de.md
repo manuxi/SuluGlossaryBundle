@@ -17,7 +17,3 @@ Die Balken tragen das Sprachkürzel (`DE`, `EN`). Als Original gilt die Standard
 Die Kachel steht in der schmalen Spalte. Sie braucht das Recht **Ansehen** für `sulu.glossary.entries` und liest die Daten nur, über das Repository des Bundles.
 
 Die letzten Änderungen zeigt die Kachel **Letzte Aktivität** des Dashboards; das Bundle protokolliert seine Ereignisse dort (siehe [Veröffentlichen](publishing.de.md)). Die Übersetzungs-Kachel des Dashboards zählt Seiten und Artikel, keine Glossar-Einträge, deshalb übernimmt diese Kachel die Sprachübersicht.
-
-## Screenshot-Bedarf
-
-- Dashboard mit der Kachel **Glossar** bei zwei Sprachen, eine davon unvollständig, mit der Liste **Was fehlt?**

@@ -15,7 +15,7 @@ Use the smart content provider `glossary_entries` to display lists of glossary e
 </property>
 ```
 
-Filters: excerpt tags and categories, limit, pagination, present as and sorting. Only the live content of the current locale is returned.
+Filters: excerpt tags and categories, type (abbreviation, acronym, term), limit, pagination and present as. Sorting by title, published, authored, created and changed date. Only the live content of the current locale is returned.
 
 ```twig
 {% for entry in entries %}
